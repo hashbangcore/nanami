@@ -671,8 +671,15 @@ dependencies = [
  "anyhow",
  "crossterm",
  "mpd",
+ "nanoargs",
  "ratatui",
 ]
+
+[[package]]
+name = "nanoargs"
+version = "0.6.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "437e3fa8607924de55a29021d5cb73b891a43586e42bd102fe68085e12ca003b"
 
 [[package]]
 name = "nix"
